@@ -25,12 +25,12 @@ export function cleanHtmlString(input: string): string {
     .replace(/<style[\s\S]*?>[\s\S]*?<\/style>/gi, "")
     .replace(/\s+style="[^"]*"/gi, "")
     .replace(/\s+class="[^"]*"/gi, "")
-    .replace(/
-{3,}/g, "
-
-")
+    .replace(/\n{3,}/g, "\n\n")
     .trim();
 }
+
+  
+
 
 export function stripHtml(html: string): string {
   return html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -51,8 +51,8 @@ export function renderAlertMarkdown(md: string): string {
       /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
       '<a href="$2" target="_blank" rel="noopener noreferrer" class="underline font-semibold">$1</a>'
     )
-    .replace(/
-/g, "<br/>");
+        .replace(/\n/g, "<br/>");
+
 }
 
 // Compress uploaded phone image to lightweight WebP DataURL
