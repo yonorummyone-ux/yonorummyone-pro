@@ -399,25 +399,13 @@ ${snippet}`.trim());
             <>
               <div className="mb-2.5 flex flex-wrap gap-1.5">
                 {[
-                  { label: "H2", code: "
-<h2>Heading</h2>
-" },
-                  { label: "H3", code: "
-<h3>Subheading</h3>
-" },
-                  { label: "Paragraph", code: "
-<p>Paragraph text...</p>
-" },
-                  { label: "Bold", code: "<strong>Bold</strong>" },
-                  { label: "List", code: "
-<ul>
-  <li>Item 1</li>
-  <li>Item 2</li>
-</ul>
-" },
-                  { label: "Quote", code: "
-<blockquote>Key quote or update note...</blockquote>
-" },
+                                        { label: "H2", code: "\n<h2>Heading</h2>\n" },
+                      { label: "H3", code: "\n<h3>Subheading</h3>\n" },
+                      { label: "Paragraph", code: "\n<p>Paragraph text...</p>\n" },
+                      { label: "Bold", code: "<strong>Bold</strong>" },
+                      { label: "List", code: "\n<ul>\n  <li>Item 1</li>\n  <li>Item 2</li>\n</ul>\n" },
+                      { label: "Quote", code: "\n<blockquote>Key quote or update note...</blockquote>\n" },
+
                   { label: "Link", code: '<a href="https://example.com">Link text</a>' },
                 ].map((btn) => (
                   <button
