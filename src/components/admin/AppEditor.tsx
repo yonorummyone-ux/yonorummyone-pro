@@ -762,25 +762,13 @@ ${template}`
                 <>
                   <div className="mb-2.5 flex flex-wrap gap-1.5">
                     {[
-                      { label: "+ H2 Heading", code: "
-<h2>Section Heading</h2>
-" },
-                      { label: "+ H3 Subhead", code: "
-<h3>Subheading</h3>
-" },
-                      { label: "+ Paragraph", code: "
-<p>Write paragraph text here...</p>
-" },
-                      { label: "+ Bold", code: "<strong>Bold Text</strong>" },
-                      {
-                        label: "+ Bullet List",
-                        code: "
-<ul>
-  <li>Point 1</li>
-  <li>Point 2</li>
-</ul>
-",
-                      },
+                      { label: "+ H2 Heading", code: "\n<h2>Section Heading</h2>\n" },
+                      { label: "+ H3 Subhead", code: "\n<h3>Subheading</h3>\n" },
+                      { label: "+ Paragraph", code: "\n<p>Write paragraph text here...</p>\n" },
+                      { label: "+ Bold", code: "<strong>Bold text</strong>" },
+                      { label: "+ Bullet List", code: "\n<ul>\n  <li>Point 1</li>\n  <li>Point 2</li>\n</ul>\n" },
+                  
+                  
                       {
                         label: "+ Link",
                         code: '<a href="https://example.com" target="_blank" rel="noopener">Link Text</a>',
